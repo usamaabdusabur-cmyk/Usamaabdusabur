@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Website Koo</title>
+</head>
+
+<body>
+
+<h1>Barnoota Online</h1>
+
+<img src="https://via.placeholder.com/300" alt="image">
+
+<h2>Video</h2>
+
+<iframe width="560" height="315"
+src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+allowfullscreen>
+</iframe>
+
+</body>
+</html>
